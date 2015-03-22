@@ -6,4 +6,4 @@ The [SainSmart 4 channel relay](https://github.com/wl-net/spark-io-humidifer-con
 
 ## A Spark Core Module
 
-You can buy a spark core from [Spark's website](https://spark.io)
+You can buy a spark core from [Spark's website](https://www.spark.io)

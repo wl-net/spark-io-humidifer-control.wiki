@@ -10,6 +10,17 @@ You do not need to completely take apart the unit in order to automate it. Start
 
 The humidifier has a control board that provides buttons and keeps track of the state of the humidfier. This board is located at the top of the unit and is difficult to access. Rather than interact with this board directly, this project simply relies on intercepting the signals from the controls to the fan and humidifer board at the bottom of the unit.
 
+<pre>
+PIN_1 - GROUND
+PIN_2 - 5V
+PIN_3 - FAN_LOW
+PIN_4 - FAN_HIGH
+PIN_5 - ULTRASONIC_ON
+PIN 6 - ULTRASONIC_LOW
+PIN 7 - ULTRASONIC_HIGH
+</pre>
+
+
 # Assembling the unit
 
 # Testing

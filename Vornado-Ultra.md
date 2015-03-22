@@ -20,6 +20,7 @@ PIN 6 - ULTRASONIC_LOW
 PIN 7 - ULTRASONIC_HIGH
 </pre>
 
+## Wiring Diagram
 
 # Assembling the unit
 

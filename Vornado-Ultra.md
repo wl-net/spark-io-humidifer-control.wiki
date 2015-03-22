@@ -6,6 +6,10 @@ You do not need to completely take apart the unit in order to automate it. Start
 
 # Connecting the Spark Core
 
+## The 7 pin connector
+
+The humidifier has a control board that provides buttons and keeps track of the state of the humidfier. This board is located at the top of the unit and is difficult to access. Rather than interact with this board directly, this project simply relies on intercepting the signals from the controls to the fan and humidifer board at the bottom of the unit.
+
 # Assembling the unit
 
 # Testing

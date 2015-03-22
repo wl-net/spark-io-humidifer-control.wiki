@@ -2,4 +2,4 @@ This page contains a list of supported humidifiers and links to directions on ho
 
 # Vornado
 
-[Vornado Ultra]
+[Vornado Ultra](https://github.com/wl-net/spark-io-humidifer-control/wiki/Vornado-Ultra)
